@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  /* Neo brand */
+  --color-neo-navy: #071b3a;
+  --color-neo-navy-light: #0d2a55;
+  --color-neo-gold: #f5b82e;
+  --color-neo-gold-dark: #d99b18;
+  --color-neo-gold-light: #fff3cf;
+
+  /* Page */
+  --color-neo-white: #ffffff;
+  --color-neo-cream: #f8f9fc;
+  --color-neo-card: #f1f4fa;
+
+  /* Text */
+  --color-neo-text: #0b1f3a;
+  --color-neo-text-muted: #5f6b7a;
+  --color-neo-text-light: #ffffff;
+
+  /* UI */
+  --color-neo-border: #dfe5ee;
+  --color-neo-green: #25d366;
+}
