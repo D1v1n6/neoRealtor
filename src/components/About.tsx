@@ -1,6 +1,6 @@
 function About() {
   return (
-    <section className="bg-neo-white px-4 pt-12 pb-6 sm:px-6 lg:px-8 lg:pt-14 lg:pb-7">
+    <section id="about" className="bg-neo-white px-4 pt-12 pb-6 sm:px-6 lg:px-8 lg:pt-14 lg:pb-7">
       <div className="mx-auto max-w-6xl">
         {/* About */}
         <div className="grid items-center gap-8 lg:grid-cols-2 lg:gap-12">

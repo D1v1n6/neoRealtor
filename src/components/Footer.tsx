@@ -8,11 +8,19 @@ function Footer() {
 
           {/* Brand */}
           <div>
-            <h2 className="text-2xl font-bold text-white">
-              neo
-            </h2>
+            <div className="flex items-center">
+            <img
+              src="/neo-logo.png"
+              alt="Neo Realty and Consults Ltd"
+              className="-ml-2 h-9 w-9 object-contain"
+            />
 
-            <p className="mt-1 text-[10px] text-white/50">
+            <h1 className="-ml-1 text-xl font-bold text-white">
+              neo
+            </h1>
+          </div>
+
+            <p className="-mt-2 text-[10px] text-white/50">
               Realty and Consults Ltd
             </p>
 
@@ -50,7 +58,7 @@ function Footer() {
           </div>
 
           {/* Contact */}
-          <div>
+          <div id="contact">
             <h3 className="text-xs font-semibold uppercase tracking-wider text-neo-gold">
               Contact
             </h3>

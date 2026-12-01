@@ -65,7 +65,7 @@ const propertyImages: Record<string, string> = {
 
 function Properties() {
   return (
-    <section className="bg-neo-cream px-4 pt-6 pb-12 sm:px-6 lg:px-8 lg:pt-7 lg:pb-14">
+    <section id="properties" className="bg-neo-cream px-4 pt-6 pb-12 sm:px-6 lg:px-8 lg:pt-7 lg:pb-14">
       <div className="mx-auto max-w-6xl">
         {/* Section heading */}
         <div className="mb-6">
